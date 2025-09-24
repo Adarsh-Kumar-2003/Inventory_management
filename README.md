@@ -1,2 +1,1 @@
-# Inventory_management
-Inventory Management Optimisation
+# inventory_management
